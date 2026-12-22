@@ -1,0 +1,6 @@
+.pose_state
+.*.tmp
+*.tmp
+.DS_Store
+__pycache__/
+*.pyc

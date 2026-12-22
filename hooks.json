@@ -1,0 +1,49 @@
+{
+  "xiaoguga-companion-react": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "sh ./scripts/set-pose.sh session_start",
+        "timeout": 3
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "sh ./scripts/set-pose.sh pre_invocation",
+        "timeout": 3
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ./scripts/set-pose.sh pre_tool",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ./scripts/set-pose.sh post_tool",
+            "timeout": 3
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "sh ./scripts/set-pose.sh stop",
+        "timeout": 3
+      }
+    ]
+  }
+}

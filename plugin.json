@@ -1,0 +1,13 @@
+{
+  "name": "xiaoguga-theme",
+  "displayName": "小咕嘎",
+  "version": "1.0.0",
+  "description": "保持 Antigravity 默认配色不变，在对话输入框右上沿放置 Retina 高清「小咕嘎」毛绒企鹅挂件，并根据对话与任务生命周期自动切换敲电脑、看书、比心、狂奔、鞠躬、喝茶等动作。",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "Venustar-ZL",
+    "url": "https://github.com/Venustar-ZL"
+  },
+  "homepage": "https://github.com/Venustar-ZL/xiaoguga-theme",
+  "repository": "https://github.com/Venustar-ZL/xiaoguga-theme"
+}

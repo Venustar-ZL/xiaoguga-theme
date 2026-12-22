@@ -1,0 +1,13 @@
+{
+  "id": "xiaoguga-light",
+  "label": "小咕嘎",
+  "mode": "light",
+  "seeds": {},
+  "wallpapers": {
+    "chatColumn": {
+      "src": "assets/state-idle.svg",
+      "rendering": "auto",
+      "opacity": 0.98
+    }
+  }
+}
