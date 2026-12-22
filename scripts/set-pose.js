@@ -116,6 +116,10 @@ const RE_TASK_VERB =
   /帮我|查一下|看看|读一下|搜索|解释|什么是|为什么|怎么|在哪|哪里|有什么|跑一下|运行|测试|构建|部署|安装|分析|研究|总结|规划|方案|架构|设计|read|search|find|check|explain|inspect|build|test|deploy|install|plan|design|\brun\b/i;
 
 const RE_DIRECT_MASCOT = /小咕嘎|咕嘎/;
+const RE_STROLL =
+  /散步|走来走去|溜达|巡逻|逛逛|走一走|走两步|动起来|到处走|\bwalk\b|\bstroll\b|\bpatrol\b/i;
+const RE_SIT_STILL =
+  /别走了|站住|停下|坐好|乖乖坐|回角落|别乱跑|sit still|stay/i;
 const RE_SLEEP =
   /晚安|睡觉|睡啦|好困|困了|打盹|熬夜|通宵|迷糊|犯困|sleep|sleepy|good night|\bnap\b|\bzzz\b/i;
 const RE_HEART =
@@ -146,6 +150,8 @@ function classifyPrompt(text, hour) {
   const allowExpressive = directMascot || (!isDevWork && !hasTaskVerb);
 
   if (allowExpressive) {
+    if (RE_STROLL.test(text)) return { state: 'stroll', sticky: true };
+    if (RE_SIT_STILL.test(text)) return { state: 'tea', sticky: true };
     if (RE_SLEEP.test(text)) return { state: 'sleep', sticky: true };
     if (RE_HEART.test(text)) return { state: 'heart', sticky: true };
     if (RE_EXCITED.test(text)) return { state: 'excited', sticky: true };

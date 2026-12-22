@@ -1,8 +1,8 @@
 {
   "name": "xiaoguga-theme",
   "displayName": "小咕嘎",
-  "version": "1.1.0",
-  "description": "保持 Antigravity 默认配色不变，提供 2.5K 无损绘本级晨光/星夜首页壁纸，并在对话输入框右上沿放置全比例自适应的「小咕嘎」毛绒企鹅挂件，支持 10 套动作、分时段待机与情绪保持互动。",
+  "version": "1.2.0",
+  "description": "保持 Antigravity 默认配色不变，提供 2.5K 无损绘本级晨光/星夜首页壁纸，并在对话输入框顶沿放置会转身巡逻、摆臂散步与蹦跳的「小咕嘎」毛绒企鹅挂件，支持分时段待机与情绪保持互动。",
   "logo": "assets/logo.png",
   "author": {
     "name": "Venustar-ZL",
