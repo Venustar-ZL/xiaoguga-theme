@@ -3,15 +3,15 @@
     "SessionStart": [
       {
         "type": "command",
-        "command": "sh ./scripts/set-pose.sh session_start",
-        "timeout": 3
+        "command": "node scripts/set-pose.js session_start",
+        "timeout": 5
       }
     ],
     "PreInvocation": [
       {
         "type": "command",
-        "command": "sh ./scripts/set-pose.sh pre_invocation",
-        "timeout": 3
+        "command": "node scripts/set-pose.js pre_invocation",
+        "timeout": 5
       }
     ],
     "PreToolUse": [
@@ -20,8 +20,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh ./scripts/set-pose.sh pre_tool",
-            "timeout": 3
+            "command": "node scripts/set-pose.js pre_tool",
+            "timeout": 5
           }
         ]
       }
@@ -32,8 +32,8 @@
         "hooks": [
           {
             "type": "command",
-            "command": "sh ./scripts/set-pose.sh post_tool",
-            "timeout": 3
+            "command": "node scripts/set-pose.js post_tool",
+            "timeout": 5
           }
         ]
       }
@@ -41,8 +41,8 @@
     "Stop": [
       {
         "type": "command",
-        "command": "sh ./scripts/set-pose.sh stop",
-        "timeout": 3
+        "command": "node scripts/set-pose.js stop",
+        "timeout": 5
       }
     ]
   }

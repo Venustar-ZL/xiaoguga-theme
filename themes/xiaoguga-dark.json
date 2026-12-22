@@ -4,6 +4,11 @@
   "mode": "dark",
   "seeds": {},
   "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
     "chatColumn": {
       "src": "assets/state-idle.svg",
       "rendering": "auto",
